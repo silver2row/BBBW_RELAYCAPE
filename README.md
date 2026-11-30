@@ -45,3 +45,13 @@ This may be fun at first but soon you will find out what you can do next! Enjoy.
 Seth
 
 P.S. All for now. Enjoy it while it lasts...
+
+Also, this is something I have noticed that I did discuss earlier:
+
+```
+(Note: If you specifically need to use gpiod
+instead of sysfs, you would have to disable the leds-gpio
+node in your board's Device Tree overlay so 
+the kernel releases the pin.)
+```
+That may be a bit more complicated than just changing the DT overlay by disabling the `leds-gpio` entry.
