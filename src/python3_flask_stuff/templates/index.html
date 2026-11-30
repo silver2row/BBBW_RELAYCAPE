@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relay Control</title>
+    <style>
+        body { font-family: system-ui, sans-serif; text-align: center; margin-top: 3rem; }
+        .status { font-size: 1.5rem; margin-bottom: 1.5rem; }
+        .badge { padding: 0.25rem 0.75rem; border-radius: 6px; color: white; font-weight: bold; }
+        .on { background-color: #28a745; }
+        .off { background-color: #dc3545; }
+        button { font-size: 1.1rem; padding: 0.75rem 1.5rem; margin: 0.5rem; cursor: pointer; border: none; border-radius: 6px; }
+        .btn-on { background-color: #28a745; color: white; }
+        .btn-off { background-color: #dc3545; color: white; }
+    </style>
+</head>
+<body>
+    <h1>{{ relay_name }} Control</h1>
+
+    <div class="status">
+        Current State:
+        {% if is_on %}
+            <span class="badge on">ON</span>
+        {% else %}
+            <span class="badge off">OFF</span>
+        {% endif %}
+    </div>
+
+    <form action="{{ url_for('set_relay', state='on') }}" method="post" style="display:inline;">
+        <button type="submit" class="btn-on">Turn ON</button>
+    </form>
+
+    <form action="{{ url_for('set_relay', state='off') }}" method="post" style="display:inline;">
+        <button type="submit" class="btn-off">Turn OFF</button>
+    </form>
+</body>
+</html>

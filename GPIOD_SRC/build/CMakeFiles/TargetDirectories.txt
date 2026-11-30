@@ -1,3 +1,0 @@
-/home/debian/BBBW_RELAYCAPE/GPIOD_SRC/build/CMakeFiles/MySecond.dir
-/home/debian/BBBW_RELAYCAPE/GPIOD_SRC/build/CMakeFiles/edit_cache.dir
-/home/debian/BBBW_RELAYCAPE/GPIOD_SRC/build/CMakeFiles/rebuild_cache.dir
