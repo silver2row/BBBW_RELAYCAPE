@@ -42,10 +42,6 @@ P.S. Also...a few things to note here:
 
 This may be fun at first but soon you will find out what you can do next! Enjoy...
 
-Seth
-
-P.S. All for now. Enjoy it while it lasts...
-
 Also, this is something I have noticed that I did discuss earlier:
 
 ```
@@ -55,3 +51,8 @@ node in your board's Device Tree overlay so
 the kernel releases the pin.)
 ```
 That may be a bit more complicated than just changing the DT overlay by disabling the `leds-gpio` entry.
+
+You can either change the DTS file and/or remove the Relay Cape .dtso file from uEnv.txt in /boot/.
+
+Either way, oh and, you can use gpiod v2 now with kernel 7.3.x from beagleboard.org. The findings through
+research can help or you can use the `second_app.py` file in the /src/ files for testing purposes. 
