@@ -40,17 +40,19 @@ Please let me know how it goes.
 
 P.S. Also...a few things to note here:
 
-This may be fun at first but soon you will find out what you can do next! Enjoy...
-
 Also, this is something I have noticed that I did discuss earlier:
 
 ```
-(Note: If you specifically need to use gpiod
+Note: If you specifically need to use gpiod v2 on the newer kernels
 instead of sysfs, you would have to disable the leds-gpio
-node in your board's Device Tree overlay so 
-the kernel releases the pin.)
+and/or not load the .dtbo in uEnv.txt. The node in your board's Device
+Tree overlay makes it so the kernel does not release the pin(s).
+
+That sentence is a not an educated guess so far...
+As I wired things correctly for my circuit, I found that the
+LED does not turn on during boot. It was my poor wiring that
+caused the LED to turn on by default at boot...
 ```
-That may be a bit more complicated than just changing the DT overlay by disabling the `leds-gpio` entry.
 
 You can either change the DTS file and/or remove the Relay Cape .dtso file from uEnv.txt in /boot/.
 
